@@ -6,7 +6,9 @@
         - title: CVPR 2028
         - title: WACV 2028
         - title: ICCV 2027
+          url: https://iccv.thecvf.com/Conferences/2027/Committees
         - title: CVPR 2027
+          url: https://cvpr.thecvf.com/Conferences/2027/Organizers
         - title: WACV 2027
           url: https://wacv.thecvf.com/Conferences/2027/Organizers
         - title: ECCV 2026
@@ -29,6 +31,10 @@
         - title: ARR (ACL Rolling Review)
           url: https://aclrollingreview.org/organization
           note: (5/2021 - present)
+    - title: Language Model Chair
+      list:
+        - title: CVPR 2027
+          url: https://cvpr.thecvf.com/Conferences/2027/Organizers
 - category: Editor-in-Chief
   list:
     - title: TMLR
