@@ -55,6 +55,8 @@
       note: (Main and Evaluations & Datasets Tracks)
       list:
         - title: Top AC of NeurIPS 2026 (Evaluations & Datasets Track)
+          url: https://neurips.cc/Conferences/2026/ProgramCommittee#evaluations-datasets-area-chair
+          note: (35.9%, 129 of 359 ACs)
 - category: Reviewer
   list:
     - title: ICLR
